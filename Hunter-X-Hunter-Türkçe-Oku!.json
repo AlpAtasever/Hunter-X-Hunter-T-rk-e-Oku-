@@ -3,7 +3,7 @@
   "description": "Baştan sona bir HxH çeviri projesi.",
   "artist": "Yoshihiro TOGASHI",
   "author": "Yoshihiro TOGASHI",
-  "cover": "https://imgur.com/a/gXBUqk7",
+  "cover": "https://imgchest.com/p/o24az2a637l",
   "chapters": {
     "1": {
       "title": "Bölüm 1: Yola Koyulma Günü",
@@ -731,6 +731,14 @@
       "last_updated": "1795708527",
       "groups": {
         "Alp ATASEVER": "/proxy/api/imgchest/chapter/bp45a5g9gy5"
+      }
+    },
+    "92": {
+      "title": "Bölüm 92: 3 Eylül, part 8",
+      "volume": "10",
+      "last_updated": "1795870165",
+      "groups": {
+        "Alp ATASEVER": "/proxy/api/imgchest/chapter/vj4jreq82y8"
       }
     }
   }
